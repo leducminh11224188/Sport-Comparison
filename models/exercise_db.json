@@ -1,0 +1,20 @@
+{
+  "Squat": {
+    "video_path": "D:/video raw khoá luận (chờ crop)/video hoàn chỉnh (ngon)/squat.mp4",
+    "npy_path": "D:\\Workspace\\nckh\\models\\landmark_cache\\library\\Squat.npy",
+    "frame_count": 994,
+    "added_date": "2026-02-23 11:02"
+  },
+  "Chống đẩy": {
+    "video_path": "D:/video raw khoá luận (chờ crop)/video hoàn chỉnh (ngon)/push_up.mp4",
+    "npy_path": "D:\\Workspace\\nckh\\models\\landmark_cache\\library\\Chống đẩy.npy",
+    "frame_count": 483,
+    "added_date": "2026-02-23 14:55"
+  },
+  "Gập tạ khuỷu tay": {
+    "video_path": "D:/video raw khoá luận (chờ crop)/video hoàn chỉnh (ngon)/bicep_curl.mp4",
+    "npy_path": "D:\\Workspace\\nckh\\models\\landmark_cache\\library\\Gập tạ khuỷu tay.npy",
+    "frame_count": 1190,
+    "added_date": "2026-02-23 21:39"
+  }
+}
